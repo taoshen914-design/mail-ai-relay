@@ -1,0 +1,1 @@
+{"description":"Gmail auto-reply with the Gemini API free tier, with file-request relaying. Google Apps Script template.","license":"MIT","name":"mail-ai-relay","private":true,"scripts":{"test":"node test/routing.test.js"},"version":"0.1.0"}

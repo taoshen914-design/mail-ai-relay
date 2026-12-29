@@ -1,0 +1,13 @@
+# Never commit secrets or local config
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+.clasp.json
+.clasprc.json
+
+# Node / OS noise
+node_modules/
+.DS_Store
+*.log
